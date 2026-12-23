@@ -1,139 +1,181 @@
 # Video 001: The Catch Me If You Can hotel scene
 
-Format: 16:9 long video, about 9 to 10 minutes. Voice runs over the whole video.
+Status: ready to produce once the [CHECK] beats are watched. Version 2, 23 December 2026.
 
-**Title:** The Mistake That Let Frank Walk Out of That Hotel Room
-**Backup titles:** He Handed the FBI His Wallet. That Was the Trick. / Why Tom Hanks Lowers the Gun in Catch Me If You Can
-**Thumbnail:** Hanratty's gun on the left, a closed wallet circled on the right. Text: "HE NEVER OPENED IT"
+Format: 16:9 long video. Voice runs over the whole video.
+
+**Title:** He Never Opened the Wallet. Neither Did We.
+**Backup titles:** The Scene Where Frank Abagnale Fools the FBI Also Fooled Us / How Did He Know Carl Wouldn't Look?
+**Thumbnail:** Hanratty holding a closed wallet, circled. Text: "HE NEVER OPENED IT"
+
+**Our angle:** Larger channels have already covered this film, so this video doesn't stop at how the trick works. It uses the film's own answer, the pinstripes line, and then turns the same trick on the audience with the prison records.
 
 ## Before recording
 
-- Watch the scene once and check every beat marked [CHECK]. These come from memory of the film, not from a source.
+- Dialogue was checked against a transcript of the film. What we see on screen was not. Watch the scene once and confirm every beat marked [CHECK].
 - Keep each clip under about 7 seconds, and return to a still, a diagram or on-screen text between clips.
-- Keep film audio only where a line is being discussed.
+- On-screen device: a small bar labelled "Who has to explain himself?" that slides between CARL and FRANK after each move.
 
 ## Script
 
 ### 0:00 Hook
 
-An FBI agent has a gun pointed at the man he has been hunting. The room is full of evidence. There is one exit, and the agent is standing in it.
+An FBI agent is holding a con man's wallet. If he opens it, the chase is over.
 
-A few minutes later, that man walks out of the front of the building. Nobody chases him. And the agent is still upstairs, holding his wallet.
+He doesn't open it. He stands there, holding the answer, while the man he came to arrest walks out of the building.
 
-Most people remember this as the scene where Frank tells a great lie. But the lie isn't what saves him. The agent makes one mistake, and Frank spends the whole scene making sure he doesn't notice it.
+There are two wallets in this story. The first is a prop in a Steven Spielberg film. The second is the story of the real man the film is about, and most of us carried that one around for decades without looking inside either.
+
+I'll open both. But first, watch how he gets Carl to hold it.
 
 [VISUAL: freeze on the wallet in Hanratty's hand. Text: "He never opened it."]
 
-### 0:35 What each man knows
+### 0:40 What each man knows
 
-This is Catch Me If You Can, from 2002. Leonardo DiCaprio is Frank Abagnale Junior, a teenager passing fake checks. Tom Hanks is Carl Hanratty, the FBI agent who has followed the paper to a motel.
+This is Catch Me If You Can, from 2002. Leonardo DiCaprio is Frank Abagnale Junior, a teenager living on fake checks. Tom Hanks is Carl Hanratty, the FBI agent who has followed the paper to a motel in Los Angeles.
 
-Look at what Carl knows when he comes through the door. He knows the checks. He knows the method. He has never seen the face.
+Carl comes in with the gun, the badge and a room full of evidence. Frank is in the bathroom with nothing.
 
-Now look at what Frank knows. He knows there is a gun. That's it.
+But there's one gap. Carl knows the checks. He doesn't know the face. So for the next few minutes this scene is a contest over one question: which of these two men has to explain himself?
 
-On paper, Carl has every advantage. He has the weapon, the badge and the evidence. But he has one gap, and it's the only gap that matters. He can't recognize the man he came to arrest.
+Right now, it's Frank.
 
-[VISUAL: two columns. CARL: gun, badge, evidence. FRANK: "Carl doesn't know my face."]
+[VISUAL: the bar appears, all the way over on FRANK.]
 
-### 1:35 Move one: he acts late, not scared
+### 1:25 Move one: he answers a different question
 
-Frank comes out of the bathroom to a gun and a shouted order. [CHECK] Think about what a guilty person does here. He runs, or he freezes, or he explains.
+Carl is shouting. FBI. Hands on your head.
 
-Frank does none of those. He talks about the equipment. He starts describing the typewriter on the desk, like a man who has been cataloguing the room. [CHECK]
+And Frank starts talking about the typewriter. It's the new IBM Selectric, he says. You can change the print type in five seconds. Then he goes through the desk. More than two hundred checks. A gallon of India ink. Payroll envelopes the suspect addressed to himself.
 
-It's a strange choice until you see what it does. Carl came in with one question: are you him? Frank answers a different question: what have we got here? He has turned a suspect and a cop into two people looking at the same evidence.
+It sounds like nerves until you notice whose job he's doing. That's a list of evidence. It's what an investigator would say to another investigator.
 
-And he does it with his attention. His eyes go to the desk, not to the gun. We look where other people look. For a second, Carl does too.
+Carl asked, who are you? Frank answered, look what I found. And he says all of it while Carl is still yelling at him to put his hands up. [CHECK: Carl's gun stays on Frank through this]
 
-### 2:45 Move two: he takes the rank
+The bar has moved a little.
 
-Then comes the name. Barry Allen, United States Secret Service.
+### 2:20 Move two: "You're late"
 
-The agency is the clever part. If Frank says FBI, Carl knows he's lying. If he says local police, Carl outranks him. The Secret Service investigates counterfeiting, so it has a real reason to be in that room, and Carl has no quick way to check it.
+Then he gives a name. Barry Allen, United States Secret Service. And just before it, two words that do more work than the badge would. "You're late."
 
-And Frank doesn't claim to be Carl's friend. He acts as though Carl is late. [CHECK] Now Carl is the one with something to explain.
+Now think about the agency. If he claims to be FBI, Carl can test him in one question. But the Secret Service investigates counterfeiting. It has a reason to be in this room, and Carl has no quick way to check.
 
-Watch what happens to the gun. It doesn't drop all at once. Carl keeps it up, asks questions, and lets it sink a little at a time. Hanks plays a man who is still suspicious but has started to feel embarrassed about it. That embarrassment is what Frank needs. A person will take a risk to avoid looking foolish.
+Frank supplies the reason, too. The suspect has been dabbling in government checks. They've been following his paper trail for months. Did the FBI think they were the only ones?
 
-[VISUAL: three stills of the gun's height, with a line drawn through them.]
+So Carl has gone from the man who found the suspect to the man who got there second. He came in giving orders. Now he's saying he doesn't understand.
 
-### 4:10 Move three: he borrows a stranger
+[VISUAL: the bar slides to the middle.]
 
-A story needs proof, and Frank has none. So he finds some.
+### 3:20 Move three: the wallet
 
-He says the suspect is already caught, and his partner has him outside. He points through the window. Down there, a man is walking to a car. [CHECK]
+Carl is still good at his job. He asks to see some credentials.
 
-That man has nothing to do with any of this. But Carl has just been told what he's about to see, so he sees it.
+This should be the end. Frank has no credentials. Anything he says next will sound like an excuse.
 
-The timing matters. If you show someone a picture and then explain it, they judge the explanation. If you explain first, they look for the match. Frank explains first.
+So he doesn't make an excuse. He says, take my whole wallet. And he doesn't stop there. You want my gun, too? Come over here, take my gun.
 
-He also ends the emergency. If the suspect is in custody, there's no reason to keep a gun on anyone. Carl can relax, and relaxing feels like good news.
+There's no gun that we ever see. But look at the size of those offers. Carl asked for one card. Frank is offering him everything he's carrying. Turning over the wallet would now mean calling him a liar after he has just surrendered.
 
-### 5:20 Move four: the wallet
+And before Carl can look down, Frank gives him somewhere else to look.
 
-Carl still does his job. He asks for identification.
+### 4:15 Move four: he borrows a stranger
 
-This should end it. Frank has no Secret Service badge. Any excuse will sound like an excuse. So he gives Carl more than he asked for. He hands over the whole wallet.
+Look out the window, he says. My partner's walking him to the car as we speak.
 
-And Carl doesn't open it.
+Outside, there's an old man getting into a car. [CHECK: who is visible, and who is helping him] He has nothing to do with this. But Carl has been told what he's about to see before he sees it. So he doesn't see a stranger. He sees a suspect in custody.
 
-This is the mistake. Carl asked to see identification, and what he got was the feeling of having seen it. A man with something to hide doesn't give you his wallet. So the gesture answers the question, and the evidence stays shut in Carl's hand.
+Then Frank shouts down to a partner called Murph and tells him to call the police again. And somebody answers. [CHECK: who answers, and whether Carl can see him]
 
-DiCaprio plays it as irritation, like the request is slowing him down. If he had looked hopeful for even a moment, Carl would have looked down.
+Look at the order. Wallet first, then the window. If Frank points outside first, Carl has time to come back and ask for ID. Because he does it this way round, the wallet goes into Carl's hand at the exact moment Carl's eyes leave the room.
 
-[VISUAL: hold on the wallet. Text: "Asked for ID. Got a gesture."]
+[VISUAL: a two-step diagram. 1: hand. 2: eyes.]
 
-Then Frank uses it again. When he leaves, he lets Carl keep it. [CHECK] Now Carl is holding a guarantee. Nobody walks away from his own wallet. So Carl waits.
+### 5:15 Move five: he asks for Carl's ID
 
-### 6:50 The turn
+This is the part people forget, and it's my favorite move in the scene.
 
-Frank picks up evidence and walks out with it. Carl stays behind to guard the room.
+Carl relaxes. He says he didn't expect the Secret Service on this. He gives his name. And Frank asks him, do you mind if I see some identification?
 
-Then the silence gets a little too long. Carl goes to the window. And finally, he opens the wallet.
+Carl shows it. You never can be too careful these days.
 
-There's no badge inside. It's stuffed with labels, the ones Frank peels off bottles. [CHECK]
+So here's the full picture. The real agent has just proved who he is to the fake one. And the fake one's wallet is still closed.
 
-The film has shown us that habit before. We had the clue. So the audience gets caught at the same moment Carl does, for the same reason. We were all watching the face, not the hand.
+The bar is now all the way over. Carl is the one explaining himself.
 
-### 7:45 Why the scene matters to the film
+### 6:00 The way out
 
-You could cut most chase scenes and still follow the plot. You can't cut this one, because it changes what the chase is about.
+Carl does have one more good instinct. He asks to come downstairs and take a look at this guy.
 
-Before this, Carl is after a criminal. Afterwards he's after someone who made a fool of him, and who he can't help admiring. The film spends its running time turning that into something close to a father and a son.
+Frank says, sure thing. He agrees. Then he adds a small favor. Sit tight for a second while I get this evidence downstairs. He doesn't want a maid walking in and making the bed.
 
-The name matters too. Barry Allen is the Flash. It's a comic book name. Later, that's what tells Carl who he's really chasing. Grown men don't reach for a superhero when they need a name in a hurry. A kid does.
+He has given Carl a job. Guard the room. So Carl guards an empty room, and lets the evidence walk out of it.
 
-So the best lie in the film is also the one that gives him away.
+And at the door, Carl remembers. Your wallet.
 
-### 8:40 The real story
+You hang onto it for a minute, Frank says. I trust you.
 
-There's one more con here, and it may be on us.
+I trust you. From him.
 
-The film is based on the real Frank Abagnale's own account. In 2020, the author Alan Logan published prison records showing Abagnale was in a New York prison for much of the period when he said he was flying around posing as a pilot and a doctor.
+Now Carl waits, and he finally looks. There's no badge. There are labels, peeled off bottles. [CHECK: what we see, and the order of the wallet and the window] We'd already seen Frank peeling them. [CHECK: shown earlier in the film] A label is the part that tells you what's inside, and he'd been carrying around a pocketful with nothing behind them.
 
-And the hotel arrest? In 2022, a retired FBI agent, Alan Brown, described arresting him in 1970 in a hotel room in Georgia. By his account it was routine. No speech, no stranger at the window.
+### 7:05 The film gives you the answer
 
-So a man told a confident story, handed it over as if checking it would be rude, and for decades most people didn't open the wallet.
+You don't need me to explain why it worked, because Carl asks him.
+
+It's later, on Christmas. Frank calls him, and Carl wants to know one thing. How did you know I wouldn't look in your wallet?
+
+And Frank says it's the same reason the Yankees always win. Nobody can keep their eyes off the pinstripes.
+
+That's his father's line. Near the start of the film, his father tells him the Yankees don't win because of Mickey Mantle. They win because the other teams can't stop staring at the uniform.
+
+Carl argues with him. He says the Yankees win because they have Mickey Mantle, and nobody bets on the uniform. And Frank asks if he's sure about that.
+
+Carl had bet on the uniform. He was still holding the ticket.
+
+But the call costs Frank something. Carl works out that he has nobody else to phone on Christmas. And the name gives him away as well. A kid in a diner hears "Barry Allen" and recognizes it from a comic book. That's the Flash. And that's how Carl finds out he has been chasing a kid.
+
+### 8:20 The second wallet
+
+So let's open the other one.
+
+The film comes from the real Frank Abagnale's account of his own life. The teenage years on the run. The pilot, the doctor, the lawyer.
+
+In 2020, the author Alan Logan published what he'd found in public records. They put Abagnale in Great Meadow Prison in New York from July 1965 to December 1968. Those are years when he was supposed to be out there doing it.
+
+There was a real check case. The federal conviction over Pan Am checks involved ten of them. Together they came to less than fifteen hundred dollars.
+
+Abagnale's answer, when a reporter asked about the book, was that he hadn't read it and didn't think it was worthy of a comment.
+
+And here's what gets me. This wasn't hidden. Newspaper reporters were already taking the story apart in 1978. That's twenty-four years before the film came out.
+
+He told it well, he looked the part, and he offered it so freely that checking felt rude.
 
 ### 9:25 Close
 
-Go back and watch the scene with your eyes on Carl's hands. You can see the exact second he should have looked.
+Go back and watch the scene with your eyes on Carl's left hand and right hand, and forget the faces. You'll see how long he's holding it. [CHECK: which hand]
 
-Tell me when you think Carl knew. Was it at the window, or was it before? And tell me which scene to take apart next.
+Then tell me the moment you'd have looked. When he says you're late? When he offers the gun? Or would you have been standing there too, guarding an empty room?
 
 This is Late Night Reels. One scene at a time.
 
 ## Sources
 
-- Filming, cast, Joseph Shea as Hanratty's basis, "Barry Allen": https://en.wikipedia.org/wiki/Catch_Me_If_You_Can
-- Prison records and Alan Brown's account of the 1970 arrest: https://en.wikipedia.org/wiki/Frank_Abagnale
-- Film against reality: https://www.slashfilm.com/601001/the-fascinating-true-and-not-so-true-story-behind-catch-me-if-you-can
+| Claim | Source | Strength |
+| --- | --- | --- |
+| Dialogue and its order: typewriter, "you're late", wallet, window, Murph, Carl's ID, evidence, "I trust you" | [Film transcript](https://www.springfieldspringfield.co.uk/movie_script.php?movie=catch-me-if-you-can) | Fan-made transcript, no speaker names. Confirm on the film |
+| Christmas call, pinstripes line, the father's version, the diner kid | Same transcript | Same |
+| Bottle labels in the wallet | [Viewer discussion](https://boards.straightdope.com/t/a-question-about-catch-me-if-you-can/196564) | Viewers' memory. Confirm on the film |
+| Prison dates, ten checks under $1,500, 1978 reporting | [Wikipedia: Frank Abagnale](https://en.wikipedia.org/wiki/Frank_Abagnale) | Cites state archives, court records and 1978 newspapers |
+| Logan's findings, Abagnale's reply, 1978 articles | [WHYY interview](https://whyy.org/segments/the-greatest-hoax-on-earth/) | Strong |
+
+"Carl can test him in one question" and the reading of each move are our commentary.
+
+Removed from version 1: a retired agent's account of a 1970 hotel arrest, because no source for it could be opened. Also fixed: version 1 had the window before the wallet, and left out Frank asking for Carl's ID.
 
 ## Three Shorts from this video
 
 Each one makes a point about the scene and links to the long video as its related video.
 
-1. **He asked for ID. He got this instead.** (30 s) "Carl asked for ID, and Frank gave him more than he asked for. That's why it worked. Carl never opens the wallet, because a guilty man wouldn't hand it over. He got the feeling of proof, not the proof. Watch his hand. He's holding the answer the whole time."
-2. **Why he says Secret Service, not FBI** (30 s) "If Frank says FBI, he's caught. If he says police, he's outranked. The Secret Service chases counterfeiters, so it belongs in that room, and Carl can't check it. One word, and the man with the gun is the one explaining himself."
-3. **The fake name that gave him away** (35 s) "He told the FBI his name was Barry Allen. It got him out of the room. It also told them who he was, because Barry Allen is the Flash. An adult under pressure doesn't pick a superhero. A kid does. His best lie was also his biggest clue."
+1. **The fake agent asked the real one for ID** (30 s) "Everyone remembers that Carl never opens the wallet. Watch what happens right after. Frank, who is not an agent, asks Carl, who is, for his identification. And Carl shows him. He even says you can't be too careful these days. The real agent has proved who he is. The fake one is still holding all the questions."
+2. **He says two words before his fake name** (30 s) "Before Frank says Secret Service, he says, you're late. That's the whole trick. If you're late, somebody else was already in charge. So Carl stops asking who Frank is and starts working out what he missed. The man with the gun is the one explaining himself."
+3. **The film tells you why he didn't look** (35 s) "How did you know I wouldn't look in your wallet? Carl actually asks him that, on the phone, at Christmas. And Frank says it's the same reason the Yankees always win. Nobody can keep their eyes off the pinstripes. It's something his father taught him as a boy. The wallet was never the trick. The uniform was, and he wasn't even wearing one."
