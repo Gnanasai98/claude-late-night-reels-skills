@@ -1,0 +1,71 @@
+# HOOK
+CLIP|44:04.0|44:05.4|The cellar is a death trap.
+h1|That man is the hero of this movie. And he is wrong.
+CLIP|42:26.2|42:28.4|You are insane. The cellar's the safest place.
+h2|That man is the coward. The one everybody hates. And about the one thing that mattered, he was right.
+h3|By morning, seven people will have hidden in this farmhouse. The last one alive will be the hero. And he'll be alive because he went down to the cellar.
+h4|This is the argument at the center of Night of the Living Dead. It lasts about seven minutes. Almost everything that happens afterwards is hidden inside it. And the film gets you to vote for the wrong side.
+# THE TWO MEN
+a1|Quick setup. It's 1968. The dead are getting up and eating people. Ben has spent the evening nailing doors and tables over the windows of an empty farmhouse, while Barbra sits in shock on the sofa.
+a2|Then the cellar door opens. There were people under the floor the whole time.
+CLIP|41:14.0|41:17.0|How long you guys been down there? I could've used some help up here.
+a3|Look at what the film has done before anyone makes a single point. Ben has been working. Ben has been kind. We have watched him fight for this house for almost half an hour.
+a4|And Harry Cooper walks in as the man who heard a woman screaming, and stayed downstairs.
+CLIP|41:59.0|42:08.5|I'm not going to take that kind of a chance...
+a5|You've already picked your side. And the real argument hasn't even started.
+# THE ARGUMENT
+b1|So forget who you like for a minute. Just listen to what each man actually says, and keep score.
+b2|Harry goes first. One door.
+CLIP|43:28.0|43:39.0|The cellar. There's only one door, right?
+b3|One door to defend, instead of a house full of windows. That's a real argument. Now here's Ben's answer.
+CLIP|43:05.0|43:09.5|I told you, those things don't have any strength.
+b4|Ben has met a few of them, and he beat them. So he's planning for a few. Harry is planning for something else.
+CLIP|43:16.0|43:24.0|There's gonna be twenty, thirty, maybe a hundred of those things.
+b5|Remember that number. Because Ben has an answer to it, and it's a strange one. If there are that many, he says, they'll get us wherever we are.
+b6|That isn't a plan. That's a shrug. But he says it calmly, and Harry is yelling. So Ben sounds like the one making sense.
+b7|Then young Tom says something nobody really hears.
+CLIP|44:32.0|44:34.5|We can make it to the cellar if we have to.
+b8|That is the correct answer. Fight up here, and keep the cellar ready. It's sitting right there, in the middle of the argument, and both men talk straight past it.
+b9|Because by now, they aren't arguing about the cellar.
+CLIP|47:43.0|47:49.0|You can be the boss down there. I'm boss up here.
+b10|There it is. Boss. Two men in a house full of monsters, dividing up the floors.
+b11|Harry wants the food, the radio and the girl. Ben tells him he gets none of it. Harry goes down, and swears that he'll never open that door again.
+b12|From this moment, the dead outside are not the most dangerous thing in the story. The door between these two men is.
+# THE BILL
+c1|Now watch the bill arrive.
+c2|First, the escape. It's Ben's plan. Get to the truck, get to the gas pump, get everybody out. But they spill gasoline near a torch. The truck catches fire. And Tom and Judy, the two people who tried to keep the peace, die inside it.
+c3|Ben runs back to the house alone. The door is locked. And the man on the other side of it is Harry.
+c4|Here is where Harry loses the audience for good. He was right about the cellar. But a man is running for his life, and Harry leaves the door shut. Being right hasn't made him any better.
+c5|Ben breaks in, and beats him for it. And we enjoy that, which is a little uncomfortable, because the clock is running, and outside, the crowd has grown.
+c6|Twenty, thirty, maybe a hundred. That was Harry's number.
+c7|Then the lights go out, and they all come at once. Through the windows. Through the boards. Exactly the way he said they would.
+c8|Harry grabs the gun. Ben takes it back, and shoots him. Barbra is pulled out into the crowd, and one of the hands that takes her belongs to her own brother.
+c9|And now Ben is alone upstairs, in the house he said could be defended. And there's only one place left to go.
+# THE CELLAR
+d1|He opens the cellar door. He goes down the stairs. He boards it up behind him.
+d2|And it holds.
+d3|They're right above him. They have the whole house. And one door, just one, keeps them out until the sun comes up. Harry Cooper was right.
+d4|Except the film isn't finished with him either.
+d5|Because look at what was already down there. Harry's daughter, Karen. Bitten before we ever met her. Everyone knew that she was hurt. Nobody understood what it meant.
+d6|His safe place had one door, and the danger was lying on a table, on his side of it. While they fought upstairs about how to keep the dead out, one of them was dying in the cellar. She kills her mother down there.
+d7|So Ben's plan fails, and Harry's plan fails too. The only plan nobody tried was the one that Tom suggested. Do it together.
+# THE WINDOW
+e1|Which leaves Ben. The last one. It's morning, and he can hear dogs, and men outside. Rescue.
+e2|Now go back to the argument one last time. Because there was one good reason for staying upstairs. It wasn't even Ben who said it. It was Tom.
+CLIP|43:57.0|44:01.0|If a rescue party did come, we wouldn't even know it.
+e3|Up here, there were windows. If a rescue party came, they'd be able to see it.
+e4|The rescue party comes. He climbs out of the cellar that saved him. He goes to the window to see.
+CLIP|1:33:34.0|1:33:47.0|Hit him in the head. Right between the eyes.
+e5|They don't call out. They don't check. They see a shape in a window, and they fire.
+e6|Ben was wrong about the cellar, and it saved him. Tom was right about the windows, and it killed Ben.
+# WHY IT HURTS
+f1|There's one more thing you can't leave out. Ben is Black. The men with the rifles are white. And this is 1968.
+f2|George Romero said the part wasn't written that way. Duane Jones simply gave the best audition, and the script didn't change. But Jones understood what the ending would mean. He later said that a rescue was discussed, and that he argued against it. He believed that the death would hit harder than any happy ending.
+f3|He was right. The film stops moving. All that's left is grainy photographs, that look like they came out of a newspaper. Men with hooks. A body on a pile. Nobody ever learns his name.
+f4|We know it. We spent the whole night with him. And they never even asked.
+# CLOSE
+g1|So, who was right? Harry was right about the door. Ben was right about Harry. And neither of them could say so, because by then it was about who was boss.
+g2|That's why this scene still works. You don't lose to the monsters. You lose an argument, in a living room, to somebody you can't stand.
+g3|Next time you watch it, try voting for Harry. It's a much more frightening film.
+p1|And you can watch it tonight, for free. The film was first called Night of the Flesh Eaters. The distributor changed the title, and when they remade the title card, the copyright notice was left off. Under American law at the time, that put the whole film in the public domain. So this is one of the few classics where I can show you the scene, instead of just describing it.
+g4|If you want more scenes taken apart like this one, subscribe. And tell me in the comments. Upstairs, or the cellar?

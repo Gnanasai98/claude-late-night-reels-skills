@@ -1,0 +1,20 @@
+# source times are seconds in the 480p film
+CL={'t0':(2851.05,2856.35,"If you're stupid enough to go die in that trap, that's your business.|However, I am not stupid enough to follow you.",2854.1),
+'c_ins':(2543.0,2545.95,"You are insane. The cellar's the safest place.",0),
+'c_help':(2470.4,2473.35,"How long you guys been down there?|I could've used some help up here.",2471.75),
+'c_chance':(2515.75,2523.45,"I'm not going to take that kind of a chance when we've got a safe place.|...risk our lives just because somebody might need help, huh?",2519.55),
+'c_door':(2605.3,2612.55,"The cellar. There's only one door, right?|Just one door. That's all we have to protect.",2609.6),
+'c_str':(2582.62,2587.0,"I told you, those things don't have any strength.|I smashed three of them and pushed another one out the door.",2584.1),
+'c_hund':(2593.75,2601.8,"There's not going to be five, or even ten.|There's gonna be twenty, thirty, maybe a hundred of those things.|As soon as they know we're here, this place is gonna be crawling with them.",(2596.0,2598.75)),
+'c_ifwe':(2669.2,2671.6,"We can make it to the cellar if we have to.",0),
+'c_boss':(2860.55,2866.1,"Now, get the hell down in the cellar.|You can be the boss down there. I'm boss up here.",2862.8),
+'c_resc':(2634.2,2638.35,"But down there, with no windows, if a rescue party did come,|we wouldn't even know it.",2637.0),
+'c_shot':(5603.2,5620.6,"|All right, Vince. Hit him in the head. Right between the eyes.||Good shot. Okay, he's dead. Let's go get him.|That's another one for the fire.",(5608.35,5610.7,5613.4,5617.0+1.7))}
+SEQ=[('clip','t0'),('vo','h1',[2190.2]),('clip','c_ins'),('vo','h2',[2592.4,2655,4416]),('vo','h3',[5204,5232,5194,5336]),('vo','h4',[2589.5,2601.0,2767,2863]),('title',),
+('vo','a1',[768,1022,1498,1968,2144]),('vo','a2',[2438.2,2445.5]),('clip','c_help'),('vo','a3',[1234,2016,1904,2183]),('vo','a4',[2477.6,2495]),('clip','c_chance'),('vo','a5',[2503.6,2511.5]),
+('card','THE ARGUMENT',2590),('vo','b1',[2623,2649]),('vo','b2',[2578.5]),('clip','c_door'),('vo','b3',[2606,1968,2696.5,2571]),('clip','c_str'),('vo','b4',[1022,2594]),('clip','c_hund'),('vo','b5',[2771,2602.1,2648.2]),('vo','b6',[2183,2657]),('vo','b7',[2565.8]),('clip','c_ifwe'),('vo','b8',[2673,2664,2688.5]),('vo','b9',[2814]),('clip','c_boss'),('vo','b10',[2862.9,2826.5]),('vo','b11',[2820,2845,2870.9]),('vo','b12',[2892,2902.5,2882.5]),
+('card','THE BILL',4094),('vo','c1',[4097]),('vo','c2',[4143,4151,4230,4252,4270,4280.5,4300.5,4311.3,4316]),('vo','c3',[4357.5,4374.5,4379]),('vo','c4',[4381,4384,4386,4391,4395]),('vo','c5',[4398,4426,4433.5,4447,4458]),('vo','c6',[4331]),('vo','c7',[4884,4903.5,4926.5,4944]),('vo','c8',[4967,4986,4989,5000,5143.5,5155]),('vo','c9',[5176,5180,5191]),
+('card','THE CELLAR',5193),('vo','d1',[5194.5,5198.5,5222]),('vo','d2',[5226.5]),('vo','d3',[5204,5211.5,5215.5,5239]),('vo','d4',[5268]),('vo','d5',[5027.5,5032,5040]),('vo','d6',[5020,5000,4936,5066.5,5071,5084]),('vo','d7',[5178,5023,2564.5]),
+('card','THE WINDOW',5474),('vo','e1',[5481,5473.5,5492]),('vo','e2',[5504,2591,2566,2633]),('clip','c_resc'),('vo','e3',[1970,5531]),('vo','e4',[5557,5584,5591]),('clip','c_shot'),('vo','e5',[5596,5611]),('vo','e6',[5585.5,5606]),
+('vo','f1',[5537,5575,5530]),('vo','f2',[2190.5,1570,1648,2303,5479,5505]),('vo','f3',[5625.6,5628,5631,5634,5639,5641.5,5713]),('vo','f4',[5726]),
+('card','SO, WHO WAS RIGHT?',2590),('vo','g1',[2609,2596.2,2851.3,2864.2]),('vo','g2',[2768.2,2592.3,4424]),('vo','g3',[2870.8,4416]),('vo','p1',[41,110,126,300,704,2606]),('vo','g4',[1497,2589.3]),('end',)]
