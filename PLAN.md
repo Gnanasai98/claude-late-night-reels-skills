@@ -15,6 +15,23 @@ The channel earns nothing today and there is no guaranteed date for the first pa
 - 13 Shorts went up before 08:00 UTC (1:30 PM India) and their middle result is 995 views. The 8 posted later have a middle result of about 50. Other things changed too, so this is a lead to test, not proof.
 - The recent Shorts retell the plot over film footage. They don't say anything about the scene that the scene doesn't already say.
 
+## What YouTube Studio shows
+
+Read on 23 December 2026, after the channel gave editor access.
+
+- Progress to early access, as of 18 December: 4 of 500 subscribers, 0 of 3,000 watch hours, about 3,000 of 3 million qualified Shorts views. Shorts watch time doesn't count toward the hours, so the 28 hours watched in the last 28 days show as 0.
+- Half of the people shown a Short swipe it away (50.1% stay). The Interstellar wave Short keeps 60.7%. The Catch Me If You Can Short keeps 43.2%, though it has the most likes.
+- 99.7% of the audience is new. Almost nobody comes back.
+- 90% of Shorts views come from the Shorts feed, 8% from search. The Jurassic World Short got 31% of its views from search, and it names the film in its title. Recent titles hide the film name.
+- Viewers: India 24%, United States 12%, Philippines 9%. Men 76%. Largest age group is 25 to 34.
+- Three Shorts have copyright claims, all for songs: Knight and Day, Mr & Mrs Smith, Black Adam. None limits reach, and none is a strike.
+
+**What this changes:** put the film's name in every title, open with the threat or the question in the first second, and use only music that is cleared for use.
+
+## The kit already for sale
+
+Most of the Shorts' descriptions point to a Movie Edit Shorts Kit on Gumroad (about 464 rupees). YouTube [doesn't make links clickable in Shorts descriptions or comments](https://support.google.com/youtube/answer/13748639), and the channel profile has no link, so viewers have nothing to tap. This is the only income that doesn't wait for YouTube's approval. Fixes: add the kit to the profile links, and put it in the description of every long video. The kit is for people who edit, not for film fans, so expect few sales.
+
 ## What YouTube asks for
 
 | Stage | Subscribers | Plus one of these | What it pays |
