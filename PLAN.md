@@ -30,7 +30,7 @@ Read on 23 December 2026, after the channel gave editor access.
 
 ## The kit already for sale
 
-Most of the Shorts' descriptions point to a Movie Edit Shorts Kit on Gumroad (about 464 rupees). YouTube [doesn't make links clickable in Shorts descriptions or comments](https://support.google.com/youtube/answer/13748639), and the channel profile has no link, so viewers have nothing to tap. This is the only income that doesn't wait for YouTube's approval. Fixes: add the kit to the profile links, and put it in the description of every long video. The kit is for people who edit, not for film fans, so expect few sales.
+Most of the Shorts' descriptions point to a Movie Edit Shorts Kit on Gumroad (about 464 rupees). YouTube [doesn't make links clickable in Shorts descriptions or comments](https://support.google.com/youtube/answer/13748639), and the channel profile has no link, so viewers have nothing to tap. This is the only income that doesn't wait for YouTube's approval. The owner decided on 23 December to leave the kit off the profile, so this plan doesn't promote it.
 
 ## What YouTube asks for
 
