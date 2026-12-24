@@ -1,0 +1,28 @@
+# source times are seconds in Detour (1945), Internet Archive copy
+CL={'c_hook':(4009.85,4019.75,"I keep trying to forget what happened,|and wonder what my life might have been|if that car of Haskell's hadn't stopped.",(4013.2,4017.2)),
+'c_ride':(1955.3,1959.5,"Hey, you! Come on, if you want a ride.",0),
+'c_woman':(1059.3,1063.6,"I was tussling with the most dangerous animal in the world.|A woman.",1062.5),
+'c_hand':(1436.4,1442.45,"But I know what you're going to hand me, even before you open your mouths.|You're going to tell me you don't believe my story of how Haskell died.",1439.65),
+'c_police':(1536.8,1540.95,"By that time I'd done just what the police would say I did,|even if I didn't.",1539.9),
+'c_step':(1585.3,1588.4,"I'll let you go now, but watch your step in the future.",0),
+'c_has':(1686.1,1688.6,"Are you Charles Haskell, Junior?|Yes.",1687.6),
+'c_afraid':(2049.4,2057.0,"That's what I was afraid of.|What'd you say?|Oh, nothing. Just thinking out loud.|People get in trouble for doing that.",(2051.1,2052.4,2054.5)),
+'c_from':(2064.2,2066.95,"Where are you coming from?|Oh, back there.",2065.4),
+'c_sprawl':(2080.6,2087.3,"She lay sprawled out with her head resting against the far door, like Haskell.|I didn't like that part of it much.",2085.0),
+'c_body':(2134.2,2143.75,"Where did you leave his body?|Where did you leave the owner of this car? You're not fooling anyone.|This buggy belongs to a guy named Haskell. That's not you, mister.",(2136.1,2140.3)),
+'c_luck':(2195.3,2212.2,"It was just my luck, picking her up on the road.|It couldn't have been Helen, or Mary, or Evelyn, or Ruth.|It had to be the very last person I should ever have met.|That's life. Whichever way you turn, fate sticks out a foot to trip you.",(2198.6,2202.3,2206.2)),
+'c_door':(3744.4,3753.2,"Vera, don't call the cops. Listen to me. I'll do anything you say.|Vera, let me in!|I'll break the phone!",(3748.2,3750.2)),
+'c_guilty':(3872.7,3886.1,"While once I'd remained beside a dead body,|planning carefully how to avoid being accused of killing him,|this time I couldn't. This time I was guilty.|I knew it. I felt it.",(3875.1,3878.3,3883.2)),
+'c_dead':(3993.5,4007.0,"...the police were looking for Haskell in connection with his wife's murder.|Isn't that a laugh?|Haskell got me into this mess, and Haskell was getting me out of it.|The police were searching for a dead man.",(3998.6,4000.9,4004.6)),
+'c_never':(4020.3,4030.1,"But one thing I don't have to wonder about. I know.|Someday a car will stop to pick me up that I never thumbed.",4025.0),
+'c_fate':(4036.4,4047.0,"Fate, or some mysterious force,|can put the finger on you or me|for no good reason at all.",(4039.9,4043.0))}
+SEQ=[('clip','c_hook'),('vo','h1',[172,3904,928]),('vo','h2',[936]),('vo','h3',[1628,1698,1856,1925]),('vo','h4',[1946]),('clip','c_ride'),('vo','h5',[344,2197,3996]),('title',),
+('card','THE FIRST CAR',940),('vo','a1',[1,762,108]),('vo','a2',[600,296,414,744,846,872]),('vo','a3',[924,931.5,996,1041]),('clip','c_woman'),('vo','a4',[1120,1104]),('vo','a5',[1310,1377,1388,1396.5,1404,1412]),('vo','a6',[1420.5,1424]),
+('card','WHY HE RUNS',1476),('vo','b1',[1433.6]),('clip','c_hand'),('vo','b2',[1003,1108,1428,1452]),('vo','b3',[1475,1486]),('vo','b4',[1504,1513,1492,1466,1574,1535,1552]),('vo','b5',[1522,1528]),('clip','c_police'),('vo','b6',[1480,1411,1525]),
+('card','HE GETS AWAY WITH IT',1628),('vo','c1',[1561]),('vo','c2',[1566,1552,1576,1581]),('clip','c_step'),('vo','c3',[1650,1660,1668,1676,1681]),('clip','c_has'),('vo','c4',[1698]),('vo','c5',[1570,1690,1556,1858,1866]),('vo','c6',[1821,1906,1912,1925,376]),('vo','c7',[1930]),
+('card','THE SECOND CAR',2000),('vo','d1',[1934,1939.5,1945.5,1948.5]),('vo','d2',[1951.5,1961,1948,1954.2]),('vo','d3',[1949.5]),('clip','c_ride2'),('vo','d4',[1421,1955]),('vo','d5',[1963,1971,1975,1980]),('vo','d6',[1987,1041,1124.5,1991]),('vo','d7',[1993,1997]),
+('card','WHAT HE NOTICES',2014.1),('vo','e1',[2002,2008]),('vo','e2',[2014.1,2020,2026,2043]),('clip','c_afraid'),('vo','e3',[2036]),('vo','e4',[2059]),('clip','c_from'),('vo','e5',[2067.5,2071]),('vo','e6',[2076.5]),('vo','e7',[(1381.2,2084)]),('clip','c_sprawl'),('vo','e8',[2100,2108,2115,2121,2127]),('vo','e9',[2131.0]),('clip','c_body'),('vo','e10',[2146,1988]),
+('card','THE CASE FOR FATE',2204),('vo','f1',[2176]),('clip','c_luck'),('vo','f2',[2214,1966,2290]),('vo','f3',[2230,2300,2328,2350,2364]),('vo','f4',[1972,916,922]),('vo','f5',[2236,2340,1954.3,2168,174]),
+('card','TWO DOORS',3752),('vo','g1',[2310,2378,3098,3293,3345,3360]),('vo','g2',[3449,3527,3700,3567,3722,3725.5]),('clip','c_door'),('vo','g3',[3742.3,3756,3763.5]),('vo','g4',[1413,1420.5,3770,3731,1486,3908]),('vo','g5',[3893]),('clip','c_guilty'),
+('card','THE LAST CAR',4041),('vo','i1',[3976,3987]),('clip','c_dead'),('vo','i2',[3930,1552,376,3985]),('vo','i3',[3988,4010.5,928]),('vo','i4',[1987,1962,1955.2]),('vo','i5',[4018]),('clip','c_never'),('vo','i6',[4030.1,931.5]),('vo','i7',[1964,1951.5,1954.3,1960]),('vo','i8',[(931,1991)]),('vo','i9',[936,1997,3969,1984]),('vo','i10',[4013,1955,1998,376,1911]),('clip','c_fate'),('film','the end',4050.5,6.5),('end',)]
+CL['c_ride2']=CL['c_ride']
