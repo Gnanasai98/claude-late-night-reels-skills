@@ -34,7 +34,7 @@ Then he saw a stranger by the side of the road, and he said this.
 
 [CLIP 0:32:36 to 0:32:39: "Hey, you! Come on, if you want a ride."]
 
-Most videos about Detour ask if Al is lying. I'm going to believe every word he says. Because even if it's all true, he's still leaving something out.
+People who write about Detour like to ask if Al is lying. I'm going to believe every word he says. Because even if it's all true, he's still leaving something out.
 
 ### 0:50 The first car
 
