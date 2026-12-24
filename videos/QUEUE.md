@@ -1,6 +1,6 @@
 # Script queue
 
-Updated 23 December 2026, evening. From now on, new scripts use films that are public domain in the US, so the video can show the real scenes.
+Updated 24 December 2026. New scripts use films that are public domain in the US, so the video can show the real scenes.
 
 ## Finished
 
@@ -10,16 +10,12 @@ Updated 23 December 2026, evening. From now on, new scripts use films that are p
 
 ## Next
 
-| Order | Scene | Starting idea | Rights in the US | Stage |
+| Order | Scene | Angle | Rights in the US | Stage |
 | --- | --- | --- | --- | --- |
-| 1 | Frankenstein (1931), the girl at the lake | He was playing her game by her rules: she showed him that pretty things float | Public domain from 1 January 2027. **Don't publish before then** | Write next |
-| 2 | Detour (1945), the two deaths | The only witness is the man telling us the story. Test what he says against what we see | Listed as public domain, copyright not renewed | Research |
-| 3 | D.O.A. (1950), reporting his own murder | To find | Listed as public domain, copyright not renewed | Idea |
-
-**Frankenstein, what is known so far**
-- Censors in Massachusetts, Pennsylvania and New York cut the second part of the scene in 1931. The studio later cut the negative too. The missing footage was found in the 1980s. ([Wikipedia](https://en.wikipedia.org/wiki/Frankenstein_(1931_film)), [SlashFilm](https://www.slashfilm.com/893070/why-universals-frankenstein-was-censored-years-after-release))
-- The new year release is [in the news now](https://abc7.com/story/dracula-frankenstein-movies-will-enter-public-domain-2027/20157986/), so early January is a good time to publish.
-- Closest rival: Vintage vault, "The Censored Scene That Revealed What Really Happened to Maria", 64,107 views since 16 October. The censorship is their angle, so ours is the game itself. Nobody here has watched their video.
+| 1 | [Frankenstein (1931), the lake](002-frankenstein-lake/script.md) | Nobody ever asks how Maria died | Public domain from 1 January 2027. **Don't publish before then** | Script written. Needs the footage check |
+| 2 | Metropolis (1927), scene to choose | To find. The competitor scout saw one lost-scene video with 204,555 views on a small channel, and a similar one with 263 | Published in 1927, so the 95-year term has ended. Use no restoration or newer music | Research next |
+| 3 | Detour (1945), the two deaths | Needs a new angle. Small rivals already ask whether the narrator is lying | Listed as public domain. Still to confirm | Research |
+| 4 | D.O.A. (1950), reporting his own murder | To find. Four recent rivals got 2 to 113 views, so demand is unproven | Listed as public domain. Still to confirm | Idea |
 
 ## On hold: films still in copyright
 
