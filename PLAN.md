@@ -93,9 +93,10 @@ The Shorts route to early access takes 3 million views in 90 days. The channel h
 We now start with films that are public domain in the US, because we can show the real scenes with much less copyright risk.
 
 1. Night of the Living Dead (1968): the cellar argument. [Finished](videos/001-night-of-the-living-dead/), not posted yet.
-2. Detour (1945): the wrong car. No US copyright renewal found in the printed records. Script ready.
-3. Frankenstein (1931): the lake scene. Do not publish before 1 January 2027, when it enters the US public domain. Script ready.
-4. D.O.A. (1950). Public domain status still to be confirmed.
+2. Detour (1945): the wrong car. No US copyright renewal found in the printed records. [Finished](videos/002-detour/), not posted yet.
+3. The Stranger (1946): the dinner scene. No US copyright renewal found in the printed records. Script and footage ready. We cut it once the first two videos are live, so their viewer numbers can shape the edit.
+4. Frankenstein (1931): the lake scene. Do not publish before 1 January 2027, when it enters the US public domain. Script ready.
+5. D.O.A. (1950). Public domain status still to be confirmed.
 
 On hold, because the films are under copyright: Catch Me If You Can, No Country for Old Men, Interstellar, Jurassic Park, Inglourious Basterds, The Dark Knight.
 
