@@ -5,7 +5,7 @@ Status: draft 1, 24 December 2026. **Do not publish before 1 January 2027**, whe
 Format: 16:9 long video. Voice and the film's own dialogue.
 
 **Title:** Nobody Asked What Happened at the Lake (Frankenstein, 1931)
-**Backup titles:** The Monster Was Convicted Without a Witness / For Fifty Years, This Missing Shot Made Frankenstein's Monster a Murderer
+**Backup titles:** The Monster Was Convicted Without a Witness / They Hunted Him Without Asking One Question
 **Thumbnail:** the Monster and Maria kneeling at the water, a flower between them. Text: "NO WITNESSES"
 
 **Our angle:** Rival titles are about the censored footage. This video is a trial. The claim a viewer can check: in the whole film, nobody ever asks how Maria died.

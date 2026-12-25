@@ -1,21 +1,23 @@
 # Script queue
 
-Updated 24 December 2026. New scripts use films that are public domain in the US, so the video can show the real scenes.
+Updated 25 December 2026. New scripts use films that are public domain in the US, so the video can show the real scenes.
 
 ## Finished
 
 | Scene | Angle | Stage |
 | --- | --- | --- |
 | [Night of the Living Dead, the cellar argument](001-night-of-the-living-dead/) | The most hated man was right | Video 1. Made by the growth lead, not on YouTube yet |
+| [Detour (1945), the wrong car](002-detour/) | He blames the car that stopped for him, and never mentions the woman he called over | Video 2. Made by the growth lead, not on YouTube yet. [First script](003-detour/script.md) |
 
 ## Next
 
 | Order | Scene | Angle | Rights in the US | Stage |
 | --- | --- | --- | --- | --- |
-| 1 | [Detour (1945), the wrong car](003-detour/script.md) | He blames the car that stopped for him, and never mentions the woman he called over | Public domain. The renewal lists for 1972 to 1974 were checked and it isn't there | **Script written, with clip times. Ready to produce now** |
-| 2 | [Frankenstein (1931), the lake](002-frankenstein-lake/script.md) | Nobody ever asks how Maria died | Public domain from 1 January 2027. **Don't publish before then** | Script written. Needs the footage check |
-| 3 | Metropolis (1927), scene to choose | To find. The competitor scout saw one lost-scene video with 204,555 views on a small channel, and a similar one with 263 | Published in 1927, so the 95-year term has ended. Use no restoration or newer music | Research next |
-| 4 | D.O.A. (1950), reporting his own murder | To find. Four recent rivals got 2 to 113 views, so demand is unproven | Listed as public domain. Still to confirm | Idea |
+| 1 | [Frankenstein (1931), the lake](002-frankenstein-lake/script.md) | Nobody ever asks how Maria died | Public domain from 1 January 2027. **Don't publish before then** | Script written. Needs the footage check |
+| 2 | [The Stranger (1946), the dinner](004-the-stranger/script.md) | One sentence gives a Nazi away, nobody at the table notices, and the detective clears him | Public domain. The renewal lists for 1973 and 1974 were checked and it isn't there | **Script written, with clip times. Ready to produce** |
+| 3 | His Girl Friday (1940), a Walter and Hildy scene to choose | To find. It is a famous two-person fight. Six recent rivals have 14 to 2,914 views | Listed as public domain. Still to confirm. The 1928 play it comes from is now out of copyright too | Research next |
+| 4 | Metropolis (1927), scene to choose | Only with a strong, specific claim. One rival has 204,649 views, but it gained 94 in a day, and nearly all other recent long videos have under 1,000 | Published in 1927, so the 95-year term has ended. Use no restoration or newer music | Moved down on the scout's advice |
+| 5 | D.O.A. (1950), reporting his own murder | To find. Four recent rivals got 2 to 113 views, so demand is unproven | Listed as public domain. Still to confirm | Idea |
 
 ## On hold: films still in copyright
 
