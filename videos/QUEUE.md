@@ -1,22 +1,41 @@
 # Script queue
 
-Updated 23 December 2026. Order can change when the numbers say so.
+Updated 25 December 2026. New scripts use films that are public domain in the US, so the video can show the real scenes.
 
-| # | Scene | Angle | Stage |
-| --- | --- | --- | --- |
-| 001 | [Catch Me If You Can, hotel room](001-catch-me-if-you-can/script.md) | He never opened the wallet, and neither did we | Ready to produce |
-| 002 | [No Country for Old Men, coin toss](002-no-country-coin-toss/script.md) | The music hidden as a refrigerator hum | Ready to produce |
-| 003 | [Interstellar, water planet](003-interstellar-86-minutes/outline.md) | The sum that should have stopped the landing | Outline, write next |
-| 004 | Jurassic Park, T. rex attack | To find. One rival has 291,755 views on "no wonder this scene is considered a masterpiece" | Idea |
-| 005 | Inglourious Basterds, tavern | To find. Recent rivals got 8 to 278 views, so demand is unproven | Idea |
-| 006 | The Dark Knight, interrogation | To find. Rivals not checked | Idea |
+## Finished
 
-"Ready to produce" means written, sourced and measured. The [CHECK] beats still need one viewing of the film.
+| Scene | Angle | Stage |
+| --- | --- | --- |
+| [Night of the Living Dead, the cellar argument](001-night-of-the-living-dead/) | The most hated man was right | Video 1. Made by the growth lead, not on YouTube yet |
+| [Detour (1945), the wrong car](002-detour/) | He blames the car that stopped for him, and never mentions the woman he called over | Video 2. Made by the growth lead, not on YouTube yet. [First script](003-detour/script.md) |
+
+## Next
+
+| Order | Scene | Angle | Rights in the US | Stage |
+| --- | --- | --- | --- | --- |
+| 1 | [The Stranger (1946), the dinner](004-the-stranger/script.md) | One sentence gives a Nazi away, nobody at the table notices, and the detective clears him | Public domain. The renewal lists for 1973 and 1974 were checked and it isn't there | **Script written, with clip times. Ready to produce** |
+| 2 | [Frankenstein (1931), the lake](002-frankenstein-lake/script.md) | Nobody ever asks how Maria died | Public domain from 1 January 2027. **Don't publish before then** | Script written. Needs the footage check |
+| 3 | His Girl Friday (1940), a Walter and Hildy scene to choose | To find. It is a famous two-person fight. Six recent rivals have 14 to 2,914 views | Listed as public domain. Still to confirm. The 1928 play it comes from is now out of copyright too | Research next |
+| 4 | Metropolis (1927), scene to choose | Only with a strong, specific claim. One rival has 204,649 views, but it gained 94 in a day, and nearly all other recent long videos have under 1,000 | Published in 1927, so the 95-year term has ended. Use no restoration or newer music | Moved down on the scout's advice |
+| 5 | D.O.A. (1950), reporting his own murder | To find. Four recent rivals got 2 to 113 views, so demand is unproven | Listed as public domain. Still to confirm | Idea |
+
+## On hold: films still in copyright
+
+| Scene | Stage |
+| --- | --- |
+| [Catch Me If You Can, hotel room](001-catch-me-if-you-can/script.md) | Script written |
+| [No Country for Old Men, coin toss](002-no-country-coin-toss/script.md) | Script written |
+| [Interstellar, water planet](003-interstellar-86-minutes/outline.md) | Outline |
+
+These can still be made later with stills, diagrams and very short clips. Jurassic Park, Inglourious Basterds and The Dark Knight are dropped from the queue for the same reason.
+
+Charade (1963) was considered and left out. The film is listed as public domain, but its music and its original story are not.
 
 ## Rules for every script
 
 1. One scene and one claim that a viewer can check.
 2. An angle the bigger videos on that scene don't have in their titles.
 3. Every fact has a source and a note on how strong it is. Anything not confirmed is marked [CHECK].
-4. Commentary carries the video. Clips stay under about 7 seconds.
+4. Commentary carries the video. Use the film's own lines as evidence, not as filler.
 5. Three Shorts, each making a point that stands alone.
+6. Before writing, record why the film is public domain in the US and check its music and source story. Use an unrestored copy, because a restoration can carry its own claim. Public domain in the US doesn't mean every country, so a video could still be blocked elsewhere.
