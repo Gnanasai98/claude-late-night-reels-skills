@@ -8,7 +8,7 @@ Format: 16:9 long video, about 11 minutes with clips. Voice and the film's own d
 **Backup titles:** He Fooled the Detective, Then He Corrected a Boy / The Detective Heard It and Let Him Go
 **Thumbnail:** Rankin at the table, eyes down on his plate (0:30:51). Text: "NOBODY NOTICED"
 
-**Our angle:** this is a con that works. The claim a viewer can check: the giveaway line passes without a single reaction, the film doesn't show us the detective's face, and he leaves the table convinced that the man is innocent.
+**Our angle:** this is a con that works. A rival Short already covers the line that exposes him, so we lead with the detective missing it. The claim a viewer can check: the giveaway line passes without a single reaction, the film doesn't show us the detective's face, and he leaves the table convinced that the man is innocent.
 
 ## Before editing
 
@@ -229,4 +229,4 @@ Outside the US the film may still be protected, so a block in some countries is 
 
 Left out on purpose: that this was the first Hollywood film to show real camp footage. It matters, but not to this scene, and it needs more care than one line.
 
-Rivals: one YouTube search for this scene on 25 December found no videos. That may mean an open gap or low demand. We can't tell which.
+Rivals: the scout found one Short, "How one dinner-table line exposed a Nazi", with 1,163 views since 25 November. We know its title only, not what it says. So the hook and the first Short must keep what that title doesn't promise: the detective hears the line and clears the man. Two searches of ours found no long video on this scene. Demand is still unproven.
