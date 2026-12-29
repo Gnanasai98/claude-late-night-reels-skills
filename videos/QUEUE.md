@@ -1,6 +1,16 @@
 # Script queue
 
-Updated 28 December 2026. New scripts use films that are public domain in the US, so the video can show the real scenes.
+Updated 29 December 2026. Long videos use films that are public domain in the US, so the video can show the real scenes.
+
+## OTT Shorts: first priority
+
+The channel owner asked for these on 28 December. They use our own graphics and voice, with no film clips. Someone has to check each story on the film before it is posted.
+
+| Order | Film | Question | Stage |
+| --- | --- | --- | --- |
+| 1 | Aakasamlo Oka Tara | Who started Kalpana's dream? | Private draft made, waiting for the owner |
+| 2 | [Drishyam 3](ott-003-drishyam-3/script.md) | The police were right, so why did they lose? | Hindi script written |
+| 3 | Jailer 2 | He does what his son refused to do | English script written |
 
 ## Finished
 
@@ -17,7 +27,7 @@ Updated 28 December 2026. New scripts use films that are public domain in the US
 | 2 | [Frankenstein (1931), the lake](002-frankenstein-lake/script.md) | Nobody ever asks how Maria died | Public domain from 1 January 2027. **Don't publish before then** | Script written and fact-checked. Four picture details need the film, from 1 January |
 | 3 | [His Girl Friday (1940), the lunch](005-his-girl-friday/script.md) | She laughs when she catches him lying, and cries when she thinks he's honest | Public domain. No renewal in the 1966, 1967 or 1968 lists | **Script written, with clip times. Ready to produce** |
 | 4 | Metropolis (1927), scene to choose | Only with a strong, specific claim. One rival has 204,649 views, but it gained 94 in a day, and nearly all other recent long videos have under 1,000 | Published in 1927, so the 95-year term has ended. Use no restoration or newer music | Research next. Moved down on the scout's advice |
-| 5 | D.O.A. (1950), reporting his own murder | To find. Four recent rivals got 2 to 113 views, so demand is unproven | Listed as public domain. Still to confirm | Idea |
+| 5 | D.O.A. (1950), reporting his own murder | To find. Four recent rivals got 2 to 113 views, so demand is unproven | Listed as public domain. Still to confirm | Idea. Paused while OTT Shorts come first |
 
 ## On hold: films still in copyright
 
