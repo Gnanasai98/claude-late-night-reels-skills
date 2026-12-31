@@ -1,6 +1,6 @@
 # Script queue
 
-Updated 30 December 2026. Long videos use films that are public domain in the US, so the video can show the real scenes.
+Updated 31 December 2026. Long videos use films that are public domain in the US, so the video can show the real scenes.
 
 ## OTT Shorts: first priority
 
@@ -8,10 +8,11 @@ The channel owner asked for these on 28 December. They use our own graphics and 
 
 | Order | Film | Question | Stage |
 | --- | --- | --- | --- |
-| 1 | Aakasamlo Oka Tara | Who started Kalpana's dream? | Private draft made, waiting for the owner |
+| 1 | Aakasamlo Oka Tara | Who started Kalpana's dream? | Private draft made. [Three lines to correct](ott-002-aakasamlo-oka-tara/source-check.md), then the owner's check |
 | 2 | [Drishyam 3](ott-003-drishyam-3/script.md) | The police were right, so why did they lose? | Hindi script written |
 | 3 | [Jailer 2](ott-001-jailer-2/script.md) | He's arrested twice. Why does he choose the second one? | Hindi script written, story checked against published summaries |
-| Not started | Alias Rukmini | To choose. It reaches Netflix on 31 December, in Hindi too | Wait for detailed ending write-ups. Its hero writes adult novels, so keep the Short clean |
+| Not started | Aakasamlo Oka Tara, second Short | He gave years to her dream, so why did he say no? | [Idea with sources](ott-002-aakasamlo-oka-tara/source-check.md). Write it after the first Short is live |
+| Not started | Alias Rukmini | To choose. It reaches Netflix on 31 December, in Hindi too | Kept low: the scout sees little Hindi interest so far. Wait for detailed ending write-ups. Its hero writes adult novels, so keep the Short clean |
 
 ## Finished
 
