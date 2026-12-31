@@ -7,8 +7,8 @@
 | In the draft now | Problem | Safer Hindi line |
 | --- | --- | --- |
 | पंद्रह साल की उम्र में (at fifteen) | Wikipedia says 15. Two others say 16 | **दसवीं के बाद** (after class 10). Two reviews say this |
-| mechanic Krishna से (to Krishna, a mechanic) | Two sources say mechanic. Three say driver | **Krishna से** (to Krishna). The spanner in the last scene still works, because two sources say he helps with the vehicle there and one calls him a mechanic |
-| लौटकर सबसे पहले उसी के पास आती है (comes to him first) | One article mentions a welcome and media interviews on her return, and doesn't give the order | **लौटकर उसी के पास आती है** (comes back to him) |
+| mechanic Krishna से (to Krishna, a mechanic) | Two sources say mechanic. Two say driver | **Krishna से** (to Krishna). The spanner in the last scene still works, because two sources say he helps with the vehicle there and one calls him a mechanic |
+| लौटकर सबसे पहले उसी के पास आती है (comes to him first) | Optional change. Two pages say she goes straight to him. One mentions a welcome and media interviews on her return, without giving the order | **लौटकर उसी के पास आती है** (comes back to him) |
 
 Full new line for the wedding: **दसवीं के बाद पिता ज़बरदस्ती उसकी शादी करा देते हैं, Krishna से।**
 
